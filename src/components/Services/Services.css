@@ -1,0 +1,174 @@
+.services {
+  padding: 110px 8%;
+  background: #faf8f5;
+}
+
+
+
+.services-header {
+  max-width: 750px;
+  margin: 0 auto 100px;
+  text-align: center;
+}
+
+.services-header span {
+  color: #a4865a;
+  font-size: 13px;
+  letter-spacing: 4px;
+  font-weight: 600;
+}
+
+.services-header h2 {
+  margin: 15px 0 20px;
+  font-size: 48px;
+  color: #d4af37;
+  font-family: Georgia, serif;
+  font-weight: 500;
+}
+
+.services-header p {
+  color: #777;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* =========================
+   SERVICE ROW
+========================= */
+
+.service-row {
+  max-width: 1200px;
+  margin: 0 auto 120px;
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+/* Image à droite */
+.service-row.reverse {
+  flex-direction: row-reverse;
+}
+
+/* =========================
+   IMAGE
+========================= */
+
+.service-image {
+  width: 55%;
+  height: 480px;
+  overflow: hidden;
+}
+
+.service-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.service-image:hover img {
+  transform: scale(1.05);
+}
+
+/* =========================
+   TEXTE
+========================= */
+
+.service-text {
+  width: 45%;
+}
+
+.service-number {
+  color: #a4865a;
+  font-size: 14px;
+  letter-spacing: 3px;
+}
+
+.service-text h3 {
+  margin: 15px 0 20px;
+  font-size: 34px;
+  font-family: Georgia, serif;
+  font-weight: 500;
+  color: #d4af37;
+}
+
+.service-text p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.9;
+  max-width: 480px;
+}
+
+/* =========================
+   BOUTON
+========================= */
+
+.service-text button {
+  margin-top: 25px;
+  padding: 12px 28px;
+  background: transparent;
+  border: 1px solid #a4865a;
+  color: #8b6f47;
+  font-size: 14px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.service-text button:hover {
+  background: #a4865a;
+  color: white;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+  .services {
+    padding: 80px 5%;
+  }
+
+  .services-header {
+    margin-bottom: 70px;
+  }
+
+  .services-header h2 {
+    font-size: 38px;
+  }
+
+  .service-row,
+  .service-row.reverse {
+    flex-direction: column;
+    gap: 35px;
+    margin-bottom: 80px;
+  }
+
+  .service-image,
+  .service-text {
+    width: 100%;
+  }
+
+  .service-image {
+    height: 400px;
+  }
+
+  .service-text h3 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .services-header h2 {
+    font-size: 32px;
+  }
+
+  .service-image {
+    height: 300px;
+  }
+
+  .service-text h3 {
+    font-size: 26px;
+  }
+}

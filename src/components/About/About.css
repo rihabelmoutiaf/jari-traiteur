@@ -1,0 +1,155 @@
+/* About.css */
+
+.about {
+  padding: 100px 8%;
+  background: #faf8f5;
+  color: #333;
+}
+
+/* ===== TITRE ===== */
+.titre {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.titre h2 {
+  font-size: 42px;
+  color: #D4AF37;
+  margin-bottom: 15px;
+  font-family: Georgia, serif;
+}
+
+.titre p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #666;
+}
+
+/* ===== CONTENU ===== */
+.about-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 70px;
+}
+
+/* ===== IMAGE ===== */
+.about-image {
+  flex: 1;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.about-image img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.about-image img:hover {
+  transform: scale(1.05);
+}
+
+/* ===== TEXTE ===== */
+.about-text {
+  flex: 1;
+}
+
+.about-text h3 {
+  font-size: 32px;
+  color: #D4AF37;
+  margin-bottom: 20px;
+  font-family: Georgia, serif;
+}
+
+.about-text p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.about-text strong {
+  color: #8b6f47;
+}
+
+/* ===== VALEURS ===== */
+.values {
+  display: flex;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.value {
+  flex: 1;
+  padding: 22px 15px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #eee;
+  transition: all 0.3s ease;
+}
+
+.value:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.value h4 {
+  font-size: 19px;
+  color: #D4AF37;
+  margin-bottom: 10px;
+  font-family: Georgia, serif;
+}
+
+.value p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+  color: #777;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .about {
+    padding: 70px 5%;
+  }
+
+  .about-content {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .about-image,
+  .about-text {
+    width: 100%;
+  }
+
+  .about-image img {
+    height: 400px;
+  }
+}
+
+@media (max-width: 600px) {
+  .titre h2 {
+    font-size: 32px;
+  }
+
+  .values {
+    flex-direction: column;
+  }
+
+  .about-image img {
+    height: 300px;
+  }
+
+  .about-text h3 {
+    font-size: 27px;
+  }
+}
